@@ -10,7 +10,7 @@
 */
 #include <iostream>
 #include <string>
-
+#include "organizer.h"
 int main(){
     std::string directory;
     std::cout<<"Enter a directory :";
@@ -22,5 +22,6 @@ int main(){
         return 1;
     }
     std::cout<<std::endl;
+    organizeFiles(directory);
     return 0;
 }
