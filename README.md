@@ -1,5 +1,5 @@
 # Smart File Organizer
-
+// some random comment
 A simple C++ console application for scanning and organizing files in a selected directory.
 
 ## Overview
